@@ -3,7 +3,7 @@
 > Rule: Complete **ONLY the first unchecked `- [ ]` task** per iteration, add focused unit tests, run `python3 -m compileall -q src tests && python3 -m unittest discover -s tests -v`, and mark ONLY that task `- [x]` when all tests pass.
 
 ## Phase 1 — Core Package, Config & SQLite Storage
-- [ ] Add `src/bacforge/config.py` defining default paths (`~/.bacforge/bacforge.db`, repo `data/` dir, env var `BACFORGE_DB`), and Moroccan 2BAC PC official subject coefficients dict (`SUBJECT_COEFFICIENTS`), with unit tests in `tests/test_config.py`.
+- [x] Add `src/bacforge/config.py` defining default paths (`~/.bacforge/bacforge.db`, repo `data/` dir, env var `BACFORGE_DB`), and Moroccan 2BAC PC official subject coefficients dict (`SUBJECT_COEFFICIENTS`), with unit tests in `tests/test_config.py`.
 - [ ] Add `src/bacforge/models.py` with clean `@dataclass` models: `Topic`, `StudySession`, `Flashcard`, `ExamRecord`, `ExamMistake`, and `to_dict()` helpers, with unit tests in `tests/test_models.py`.
 - [ ] Create `data/syllabus_2bac_pc.json` containing the official Moroccan 2BAC PC syllabus across 7 subjects (`math`, `physics`, `chemistry`, `svt`, `philosophy`, `english`, `french`), each with realistic chapters (`id`, `subject`, `title`, `coefficient`, `weight`, `semester`, `estimated_hours`) and validate schema via `tests/test_syllabus_data.py`.
 - [ ] Add `src/bacforge/db.py` implementing SQLite connection manager (WAL mode, foreign keys ON), schema migrations for `topics`, `sessions`, `flashcards`, `exams`, `exam_mistakes`, and `settings`, plus `init_db(db_path)` and `load_syllabus_into_db(conn, json_path)`, tested in `tests/test_db.py` using temp DB files.
