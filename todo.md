@@ -14,7 +14,7 @@
 - [x] Enhance `#panel-home` via `docs/js/home.js`: live exam countdown (customizable target date saved in `localStorage`), quick jump cards to every tool, daily study streak KPI, mastery progress summary, and motivational tip; test in `tests/test_docs_home.py`.
 
 ## Phase 2 — Mathematics Interactive Lab (`docs/js/math.js`)
-- [ ] Create `docs/js/math_eval.js` implementing a safe expression parser (no `eval()`!) supporting `x`, `pi`, `e`, `+ - * / ^`, `sin`, `cos`, `tan`, `exp`, `ln`, `log10`, `sqrt`, `abs`, and wire `tests/test_docs_math_eval.py`.
+- [x] Create `docs/js/math_eval.js` implementing a safe expression parser (no `eval()`!) supporting `x`, `pi`, `e`, `+ - * / ^`, `sin`, `cos`, `tan`, `exp`, `ln`, `log10`, `sqrt`, `abs`, and wire `tests/test_docs_math_eval.py`.
 - [ ] Create `docs/js/math_plot.js` generating crisp responsive **SVG** function plots with axes, gridlines, zero ticks, and multi-curve overlay support, tested in `tests/test_docs_math_plot.py`.
 - [ ] Create `docs/js/math.js` for `#panel-math` with: (a) quadratic solver (`Δ`, real & complex roots, vertex + SVG plot) and (b) custom function study (`f(x)`, numerical derivative `f'(x₀)`, Simpson integral `∫_a^b f(x)dx`, interactive SVG curve!), wired in `docs/index.html` and tested in `tests/test_docs_math.py`.
 - [ ] Extend `docs/js/math.js` with a **Complex Numbers Lab** (Cartesian → modulus, argument rad/deg, trig/exponential forms, `n`-th roots + Argand plane **SVG** diagram!) and **Arithmetic/Geometric Sequences** calculator (`u_n` and `S_n`), tested in `tests/test_docs_math_complex.py`.
