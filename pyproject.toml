@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bacforge"
+version = "0.1.0"
+description = "Zero-dependency Moroccan 2BAC PC scientific study, solver, SRS, and revision engine."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+bacforge = "bacforge.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
