@@ -8,8 +8,8 @@
 - [x] Add `src/bacforge/models.py` with clean `@dataclass` models: `Topic`, `StudySession`, `Flashcard`, `ExamRecord`, `ExamMistake`, and `to_dict()` helpers, with unit tests in `tests/test_models.py`.
 
 ## Phase 1 — Student Home, Grade Simulator & Syllabus Data
-- [ ] Add `docs/data/syllabus_math.json` (10 core Moroccan 2BAC PC Math chapters with `id`, `title`, `semester`, `hours`, `key_topics`) and `docs/data/syllabus_pc.json` (12 Physics & Chemistry chapters), with schema validation in `tests/test_docs_syllabus.py`.
-- [ ] Add `docs/data/syllabus_other.json` (SVT, Philosophy, English, French chapters for 2BAC PC with official coefficients) and extend `tests/test_docs_syllabus.py` to validate all 7 subjects.
+- [x] Add `docs/data/syllabus_math.json` (10 core Moroccan 2BAC PC Math chapters with `id`, `title`, `semester`, `hours`, `key_topics`) and `docs/data/syllabus_pc.json` (12 Physics & Chemistry chapters), with schema validation in `tests/test_docs_syllabus.py`.
+- [x] Add `docs/data/syllabus_other.json` (SVT, Philosophy, English, French chapters for 2BAC PC with official coefficients) and extend `tests/test_docs_syllabus.py` to validate all 7 subjects.
 - [ ] Build `docs/js/grade.js` implementing the official Moroccan 2BAC PC average simulator (`0.25 CC + 0.25 Régional + 0.50 National`, coefficients 7/7/5/2/2), Mention badge (`Passable` / `Assez Bien` / `Bien` / `Très Bien`), target-national solver (12..19), and `localStorage` saving; wire into `#panel-grade` in `docs/index.html` and add `tests/test_docs_grade.py`.
 - [ ] Enhance `#panel-home` via `docs/js/home.js`: live exam countdown (customizable target date saved in `localStorage`), quick jump cards to every tool, daily study streak KPI, mastery progress summary, and motivational tip; test in `tests/test_docs_home.py`.
 
