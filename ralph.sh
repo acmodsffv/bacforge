@@ -134,7 +134,7 @@ Requirements:
     consec_fails=0
 
     if [[ "$PUSH_REMOTE" == "1" ]] && git remote get-url origin >/dev/null 2>&1; then
-      if git push origin HEAD >> "$LOG_FILE" 2>&1; then
+      if GIT_TERMINAL_PROMPT=0 GIT_ASKPASS="$HOME/.config/bacforge_gh_askpass.sh" git -c credential.helper= push origin HEAD >> "$LOG_FILE" 2>&1; then
         echo "[$(date -u +%H:%M:%S)] 🚀 PUSHED to origin!" | tee -a "$LOG_FILE"
       else
         echo "[$(date -u +%H:%M:%S)] ⚠️ git push failed (commit preserved locally)." | tee -a "$LOG_FILE"
