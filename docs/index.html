@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>bacforge — منصة تلميذ الثانية باكالوريا (2BAC PC)</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <div class="brand">
+        <h1>⚡ bacforge</h1>
+        <p class="subtitle">منصتك الشاملة للتحضير لامتحان البكالوريا — 2BAC PC (المغرب)</p>
+      </div>
+      <div class="topbar-actions">
+        <button class="btn" id="themeToggle" type="button" aria-label="تبديل المظهر">🌓 المظهر</button>
+      </div>
+    </header>
+
+    <nav class="tabs" id="mainNav" aria-label="أقسام المنصة">
+      <button class="tab active" data-tab="home" type="button">🏠 الرئيسية</button>
+      <button class="tab" data-tab="grade" type="button">🎓 المعدل</button>
+      <button class="tab" data-tab="math" type="button">📐 الرياضيات</button>
+      <button class="tab" data-tab="physics" type="button">⚡ الفيزياء</button>
+      <button class="tab" data-tab="chem" type="button">🧪 الكيمياء</button>
+      <button class="tab" data-tab="cards" type="button">🗂️ البطاقات</button>
+      <button class="tab" data-tab="quiz" type="button">🧠 الاختبار</button>
+      <button class="tab" data-tab="study" type="button">🗓️ التخطيط</button>
+    </nav>
+
+    <main id="appMain">
+      <section class="panel active" id="panel-home">
+        <div class="card hero">
+          <h2>مرحباً بك في bacforge</h2>
+          <p>منصة مجانية وتفاعلية تعمل مباشرة من هاتفك أو حاسوبك — تُطوَّر أدواتها حالياً واحدة تلو الأخرى لتشمل حاسبة المعدل، المختبرات العلمية، البطاقات الذكية، الاختبارات، ومخطط المراجعة.</p>
+          <div class="home-grid" id="homeQuickCards">
+            <div class="mini-card">🎓 <strong>حاسبة المعدل</strong><span>قيد البناء</span></div>
+            <div class="mini-card">📐 <strong>مختبر الرياضيات</strong><span>قيد البناء</span></div>
+            <div class="mini-card">⚡ <strong>مختبر الفيزياء</strong><span>قيد البناء</span></div>
+            <div class="mini-card">🧪 <strong>مختبر الكيمياء</strong><span>قيد البناء</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel" id="panel-grade"><div class="card"><h2>🎓 حاسبة معدل البكالوريا</h2><p class="muted">سيُضاف المحتوى قريباً...</p></div></section>
+      <section class="panel" id="panel-math"><div class="card"><h2>📐 مختبر الرياضيات</h2><p class="muted">سيُضاف المحتوى قريباً...</p></div></section>
+      <section class="panel" id="panel-physics"><div class="card"><h2>⚡ مختبر الفيزياء</h2><p class="muted">سيُضاف المحتوى قريباً...</p></div></section>
+      <section class="panel" id="panel-chem"><div class="card"><h2>🧪 مختبر الكيمياء</h2><p class="muted">سيُضاف المحتوى قريباً...</p></div></section>
+      <section class="panel" id="panel-cards"><div class="card"><h2>🗂️ بطاقات القوانين (SM-2)</h2><p class="muted">سيُضاف المحتوى قريباً...</p></div></section>
+      <section class="panel" id="panel-quiz"><div class="card"><h2>🧠 الاختبارات السريعة</h2><p class="muted">سيُضاف المحتوى قريباً...</p></div></section>
+      <section class="panel" id="panel-study"><div class="card"><h2>🗓️ المخطط الأسبوعي والمؤقت</h2><p class="muted">سيُضاف المحتوى قريباً...</p></div></section>
+    </main>
+
+    <footer class="footer">
+      bacforge · 2BAC PC Maroc · يعمل محلياً داخل متصفحك بدون تسجيل
+    </footer>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

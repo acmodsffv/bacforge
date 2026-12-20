@@ -1,14 +1,37 @@
-# bacforge
+# ⚡ bacforge — منصة تلميذ الثانية باكالوريا (2BAC PC)
 
-Offline-first **Moroccan 2BAC PC** Scientific Study, Solver, Spaced-Repetition & Revision Engine (Zero-dependency Python 3 + SQLite + CLI + Local REST API + Web Dashboard).
+<p align="center">
+  <a href="https://acmodsffv.github.io/bacforge/">
+    <img src="https://img.shields.io/badge/🌐_افتح_الموقع_مباشرة-acmodsffv.github.io%2Fbacforge-0ea5e9?style=for-the-badge" alt="Live Website" />
+  </a>
+  <a href="https://github.com/acmodsffv/bacforge/actions">
+    <img src="https://github.com/acmodsffv/bacforge/actions/workflows/ci.yml/badge.svg" alt="CI Status" />
+  </a>
+</p>
 
-> Built & evolved autonomously via **Ralph Loop** (`OpenCode` + `Qwen3-Coder-30B-A3B` on Kaggle Dual-T4) with strict `unittest` + `compileall` gates on every iteration.
+## 🚀 جرّب الموقع مباشرة (بدون تثبيت وبدون أوامر!)
+### 👉 **[https://acmodsffv.github.io/bacforge/](https://acmodsffv.github.io/bacforge/)**
 
-## Quickstart
+منصة تعليمية مجانية ومفتوحة المصدر **موجهة مباشرة لتلاميذ 2BAC PC بالمغرب**، تعمل من الهاتف والحاسوب (أوفلاين بالكامل بعد الفتح الأول، وحفظ التقدم في متصفحك عبر `localStorage`) — **ويتم تطوير الموقع (`docs/`) مباشرة وذاتياً عبر الذكاء الاصطناعي (`Qwen3-Coder-30B-A3B` · Ralph Loop)**.
+
+## ✨ الأدوات التي يبنيها المشروع داخل الموقع
+- 🎓 **حاسبة معدل البكالوريا المغربي (2BAC PC)** بالصيغة الرسمية (`25% مراقبة + 25% جهوي + 50% وطني`) + حساب النقطة المطلوبة في الوطني لبلوغ هدفك (`14`–`19/20`).
+- 📐 **مختبر الرياضيات:** حل المعادلات من الدرجة 2 (حقيقية وعقدية)، رسم منحنيات **SVG** تفاعلي، الأعداد العقدية، الاشتقاق والتكامل العددي (Simpson)، والمتتاليات.
+- ⚡ **مختبر الفيزياء:** ثنائيات القطب `RC` و `RL` و `RLC` والرنين (مع منحنيات شحن/تفريغ)، الموجات الميكانيكية، التناقص الإشعاعي والطاقة النووية، وحركة القذيفة بمسار **SVG**.
+- 🧪 **مختبر الكيمياء:** حاسبة الكتلة المولية (تدعم الأقواس المتداخلة مثل `Fe2(SO4)3`)، جدول التقدم والمتفاعل المحد، التخفيف، `pH`/`pKa`/التكافؤ، `Faraday`، و`Nernst`.
+- 🗂️ **بطاقات القوانين الذكية (SM-2 Spaced Repetition)** لأكثر من **45 قانوناً أساسياً** مع تتبّع المراجعة وتصدير `Anki CSV`.
+- 🧠 **اختبارات سريعة (Quiz)** مصنّفة حسب المادة مع تصحيح فوري وشرح خطوة بخطوة.
+- ⏱️ **مؤقت Pomodoro + سجل جلسات المراجعة + عدّاد الأيام للامتحان الوطني.**
+- 🗓️ **مخطط المراجعة الأسبوعي الذكي** + **سجل أخطاء الفروض** (حساب، تعليل، وحدات، إشارة، منهجية).
+- 🖨️ **تصدير مطوية مراجعة A4 أبيض وأسود قابلة للطباعة + نسخ احتياطي JSON.**
+
+## 📂 هيكل المشروع
+- `docs/` ← **الموقع المباشر للطلبة** (منشور تلقائياً عبر GitHub Pages على فرع `main`).
+- `src/bacforge/` ← النواة الهندسية بلغة Python (`config.py`, `models.py`).
+- `tests/` ← اختبارات التحقق الآلية (`unittest` + فحص `node --check` للـ JS).
+- `todo.md` ← خطة التطوير المتدرجة التي ينفّذها الـ AI مباشرة.
+
+## 🛠️ فحص محلي سريع (اختياري للمطورين)
 ```bash
-PYTHONPATH=src python3 -m bacforge --help
-python3 -m unittest discover -s tests -v
+python3 -m compileall -q src tests && python3 -m unittest discover -s tests -v
 ```
-
-## Roadmap
-See [`todo.md`](todo.md) for the live 42-task autonomous build checklist.
