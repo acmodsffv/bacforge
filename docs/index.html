@@ -34,6 +34,46 @@
         <div class="card hero">
           <h2>مرحباً بك في bacforge</h2>
           <p>منصة مجانية وتفاعلية تعمل مباشرة من هاتفك أو حاسوبك — تُطوَّر أدواتها حالياً واحدة تلو الأخرى لتشمل حاسبة المعدل، المختبرات العلمية، البطاقات الذكية، الاختبارات، ومخطط المراجعة.</p>
+          
+          <!-- Exam Countdown -->
+          <div class="home-section">
+            <h3>⏰ عداد العطلة</h3>
+            <div id="exam-countdown" class="countdown-container"></div>
+          </div>
+          
+          <!-- Study Streak KPI -->
+          <div class="home-section">
+            <h3>🔥 تقدمك الدراسي</h3>
+            <div class="kpi-card">
+              <span class="kpi-value" id="study-streak">0 أيام</span>
+              <span class="kpi-label">سلاسل دراسية</span>
+            </div>
+          </div>
+          
+          <!-- Mastery Progress -->
+          <div class="home-section">
+            <h3>📊 تقدمك في المعرفة</h3>
+            <div class="progress-container">
+              <div class="progress-bar">
+                <div class="progress-fill" id="mastery-progress"></div>
+              </div>
+              <span class="progress-text" id="mastery-text">Progression: 0%</span>
+            </div>
+          </div>
+          
+          <!-- Motivational Tip -->
+          <div class="home-section">
+            <h3>💡 نصيحة تحفيزية</h3>
+            <div class="motivational-tip" id="motivational-tip">جارٍ تحميل النصيحة...</div>
+          </div>
+          
+          <!-- Quick Jump Cards -->
+          <div class="home-section">
+            <h3>🚀 انتقل سريعًا</h3>
+            <div class="quick-jump-grid" id="quick-jump-cards"></div>
+          </div>
+          
+          <!-- Old Quick Cards (keeping for reference) -->
           <div class="home-grid" id="homeQuickCards">
             <div class="mini-card">🎓 <strong>حاسبة المعدل</strong><span>قيد البناء</span></div>
             <div class="mini-card">📐 <strong>مختبر الرياضيات</strong><span>قيد البناء</span></div>
@@ -58,5 +98,6 @@
   </div>
 
   <script src="js/app.js"></script>
+  <script src="js/home.js"></script>
 </body>
 </html>

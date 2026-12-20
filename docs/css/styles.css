@@ -90,6 +90,135 @@ input, select, textarea {
   direction: ltr; text-align: left; white-space: pre-wrap;
 }
 
+.home-section {
+  margin: 20px 0;
+}
+
+.countdown-container {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 15px 0;
+}
+
+.countdown-item {
+  text-align: center;
+  padding: 10px;
+  background: var(--surface-2);
+  border-radius: 10px;
+  min-width: 70px;
+}
+
+.countdown-number {
+  display: block;
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: var(--accent);
+}
+
+.countdown-label {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.countdown-expired {
+  color: var(--danger);
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.kpi-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 15px;
+  background: var(--surface-2);
+  border-radius: 10px;
+  margin: 10px 0;
+}
+
+.kpi-value {
+  font-size: 2rem;
+  font-weight: bold;
+  color: var(--accent-2);
+}
+
+.kpi-label {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.progress-container {
+  margin: 15px 0;
+}
+
+.progress-bar {
+  height: 10px;
+  background: var(--surface-2);
+  border-radius: 5px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: var(--accent-2);
+  border-radius: 5px;
+  width: var(--progress, 0%);
+  transition: width 0.5s ease;
+}
+
+.progress-text {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.motivational-tip {
+  padding: 15px;
+  background: var(--surface-2);
+  border-radius: 10px;
+  margin: 10px 0;
+  font-style: italic;
+  color: var(--accent);
+  text-align: center;
+}
+
+.quick-jump-grid {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  margin-top: 15px;
+}
+
+.quick-jump-card {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 15px 10px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.quick-jump-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  border-color: var(--accent);
+}
+
+.card-icon {
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.card-label {
+  font-size: 0.9rem;
+  color: var(--text);
+}
+
 .footer { margin-top: 24px; text-align: center; color: var(--muted); font-size: 0.82rem; }
 
 @media print {
