@@ -1,0 +1,21 @@
+{
+  "name": "bacforge — منصة تلميذ الثانية باكالوريا (2BAC PC)",
+  "short_name": "bacforge",
+  "description": "منصة مجانية لتلاميذ 2BAC PC بالمغرب: حاسبة المعدل، مختبرات علمية، بطاقات قوانين، اختبارات، ومخطط مراجعة — تعمل دون إنترنت.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0b1020",
+  "theme_color": "#0b1020",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

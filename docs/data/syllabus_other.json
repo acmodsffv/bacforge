@@ -1,0 +1,142 @@
+[
+  {
+    "id": "svt",
+    "title": "علوم الحياة والأرض",
+    "coefficient": 2,
+    "chapters": [
+      {
+        "id": "svt_consumption",
+        "title": "استهلاك المادة العضوية وتدفق الطاقة",
+        "semester": 1,
+        "hours": 10,
+        "key_topics": ["التنفس الخلوي", "التخمر", "إنتاج الطاقة", "المبادلات الغازية"]
+      },
+      {
+        "id": "svt_genetics",
+        "title": "علم الوراثة البشرية",
+        "semester": 1,
+        "hours": 10,
+        "key_topics": ["شجرة النسب", "الأمراض الوراثية", "الاستشارة الوراثية", "احتمالات الوراثة"]
+      },
+      {
+        "id": "svt_immunology",
+        "title": "المناعة",
+        "semester": 2,
+        "hours": 8,
+        "key_topics": ["المناعة الطبيعية", "المناعة المكتسبة", "الأجسام المضادة", "اللقاحات"]
+      },
+      {
+        "id": "svt_geology",
+        "title": "الظواهر الجيولوجية وتشكل الجبال",
+        "semester": 2,
+        "hours": 8,
+        "key_topics": ["التكتونية العامة", "الاصطدام القاري", "التحول", "الصخور"]
+      }
+    ]
+  },
+  {
+    "id": "philosophy",
+    "title": "الفلسفة",
+    "coefficient": 2,
+    "chapters": [
+      {
+        "id": "philo_person",
+        "title": "مجزوءة الوضع البشري",
+        "semester": 1,
+        "hours": 8,
+        "key_topics": ["الشخص", "الغير", "التاريخ"]
+      },
+      {
+        "id": "philo_knowledge",
+        "title": "مجزوءة المعرفة",
+        "semester": 1,
+        "hours": 8,
+        "key_topics": ["النظرية والتجربة", "الحقيقة", "العلوم الإنسانية"]
+      },
+      {
+        "id": "philo_politics",
+        "title": "مجزوءة السياسة",
+        "semester": 2,
+        "hours": 8,
+        "key_topics": ["الدولة", "العنف", "الحق والعدالة"]
+      },
+      {
+        "id": "philo_ethics",
+        "title": "مجزوءة الأخلاق",
+        "semester": 2,
+        "hours": 8,
+        "key_topics": ["الواجب", "الحرية", "السعادة"]
+      }
+    ]
+  },
+  {
+    "id": "french",
+    "title": "الفرنسية",
+    "coefficient": 2,
+    "chapters": [
+      {
+        "id": "fr_boite",
+        "title": "La Boîte à Merveilles — Ahmed Sefrioui",
+        "semester": 1,
+        "hours": 8,
+        "key_topics": ["Résumé", "Personnages", "Thèmes", "Registres"]
+      },
+      {
+        "id": "fr_condamne",
+        "title": "Le Dernier Jour d'un condamné — Victor Hugo",
+        "semester": 1,
+        "hours": 8,
+        "key_topics": ["Plaidoyer contre la peine de mort", "Narrateur", "Argumentation"]
+      },
+      {
+        "id": "fr_antigone",
+        "title": "Antigone — Jean Anouilh",
+        "semester": 2,
+        "hours": 8,
+        "key_topics": ["Tragédie moderne", "Personnages", "Conflit", "Genre théâtral"]
+      },
+      {
+        "id": "fr_method",
+        "title": "منهجية اللغة الفرنسية",
+        "semester": 2,
+        "hours": 6,
+        "key_topics": ["Résumé", "Analyse de texte", "Production écrite", "Lectures cursives"]
+      }
+    ]
+  },
+  {
+    "id": "english",
+    "title": "الإنجليزية",
+    "coefficient": 2,
+    "chapters": [
+      {
+        "id": "en_reading",
+        "title": "Reading Comprehension",
+        "semester": 1,
+        "hours": 6,
+        "key_topics": ["Skimming", "Scanning", "True/False justification", "Vocabulary"]
+      },
+      {
+        "id": "en_language",
+        "title": "Language — Grammar",
+        "semester": 1,
+        "hours": 6,
+        "key_topics": ["Tenses", "Conditionals", "Passive voice", "Reported speech"]
+      },
+      {
+        "id": "en_functions",
+        "title": "Communication Functions",
+        "semester": 2,
+        "hours": 4,
+        "key_topics": ["Expressing opinion", "Agreeing/Disagreeing", "Complaining", "Advising"]
+      },
+      {
+        "id": "en_writing",
+        "title": "Writing",
+        "semester": 2,
+        "hours": 6,
+        "key_topics": ["Paragraph", "Opinion essay", "Formal letter", "Article"]
+      }
+    ]
+  }
+]

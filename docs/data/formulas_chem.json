@@ -1,0 +1,107 @@
+[
+  {
+    "id": "chem-01",
+    "subject": "chem",
+    "chapter": "mole",
+    "front": "علاقة كمية المادة n بالكتلة m والكتلة المولية M والتركيز C ؟",
+    "back": "n = m/M ; C = n/V"
+  },
+  {
+    "id": "chem-02",
+    "subject": "chem",
+    "chapter": "solution",
+    "front": "كتلة المذاب اللازمة لتحضير محلول ؟",
+    "back": "m = C·M·V (V باللتر)"
+  },
+  {
+    "id": "chem-03",
+    "subject": "chem",
+    "chapter": "dilution",
+    "front": "علاقة التخفيف ؟",
+    "back": "C₁·V₁ = C₂·V₂ (كمية المادة المذابة لا تتغير)"
+  },
+  {
+    "id": "chem-04",
+    "subject": "chem",
+    "chapter": "advancement",
+    "front": "كيف نحدد المتفاعل المحدود في جدول التقدم ؟",
+    "back": "المتفاعل الذي يعطي أصغر قيمة لـ n₀/معامل ستوكيومتري ; x_max = min(n₀/ν)"
+  },
+  {
+    "id": "chem-05",
+    "subject": "chem",
+    "chapter": "ph",
+    "front": "pH محلول حمض قوي تركيزه C (C < 10⁻⁶ mol/L) ؟",
+    "back": "pH = -log([H₃O⁺]) = -log C"
+  },
+  {
+    "id": "chem-06",
+    "subject": "chem",
+    "chapter": "ph",
+    "front": "pH محلول قاعدة قوية تركيزه C ؟",
+    "back": "pH = 14 + log C = 14 - pOH"
+  },
+  {
+    "id": "chem-07",
+    "subject": "chem",
+    "chapter": "ph",
+    "front": "الجداء الأيوني للماء KW عند 25°C ؟",
+    "back": "KW = [H₃O⁺]·[OH⁻] = 10⁻¹⁴ ; pH + pOH = 14"
+  },
+  {
+    "id": "chem-08",
+    "subject": "chem",
+    "chapter": "ph",
+    "front": "علاقة هندرسون-هاسلبالخ لمحلول منظم ؟",
+    "back": "pH = pKa + log([A⁻]/[AH])"
+  },
+  {
+    "id": "chem-09",
+    "subject": "chem",
+    "chapter": "titration",
+    "front": "علاقة نقطة التكافؤ في المعايرة الحمضية-القاعدية ؟",
+    "back": "Cₐ·Vₐ = C_b·V_b (عند التكافؤ n(A) = n(B))"
+  },
+  {
+    "id": "chem-10",
+    "subject": "chem",
+    "chapter": "faraday",
+    "front": "قانون فاراداي للتحليل الكهربائي ؟",
+    "back": "Q = I·t = z·n(e⁻)·F ; n(métal) = I·t/(z·F) ; F ≈ 96500 C/mol"
+  },
+  {
+    "id": "chem-11",
+    "subject": "chem",
+    "chapter": "nernst",
+    "front": "معادلة نيرنست لجهد الثنائي (Ox/Réd) ؟",
+    "back": "E = E⁰ - (R·T/(n·F))·ln Q ; عند 25°C: E = E⁰ - (0.059/n)·log Q"
+  },
+  {
+    "id": "chem-12",
+    "subject": "chem",
+    "chapter": "equilibrium",
+    "front": "ما الفرق بين ثابتة التوازن K وحاصل التفاعل Q ؟",
+    "back": "K ثابتة عند التوازن ; إذا Q < K التفاعل يتقدم في الاتجاه المباشر، وإذا Q > K في الاتجاه العكسي"
+  },
+  {
+    "id": "chem-13",
+    "subject": "chem",
+    "chapter": "kinetics",
+    "front": "سرعة التفاعل وزمن نصف العمر لتفاعل من الرتبة 1 ؟",
+    "back": "v = -(1/ν)·d[X]/dt ; t½ = ln2/k (تفاعل من الرتبة 1)"
+  },
+  {
+    "id": "chem-14",
+    "subject": "chem",
+    "chapter": "kinetics",
+    "front": "قانون سرعة التفاعل v = k·[A]^a·[B]^b ؟",
+    "back": "a و b رتبتان تجريبيتان تحددان بالتجربة ; k ثابتة السرعة تتعلق بدرجة الحرارة"
+  },
+  {
+    "id": "chem-15",
+    "subject": "chem",
+    "chapter": "esterification",
+    "front": "معادلة الأسترة وخاصية التفاعل ؟",
+    "back": "حمض الكربوكسيل + كحول ⇌ إستر + ماء ; تفاعل بطيء ومحدود (حالة توازن) ويسرعه حمض الكبريتيك"
+  }
+]

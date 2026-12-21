@@ -1,0 +1,142 @@
+[
+  {
+    "id": "phys-01",
+    "subject": "physics",
+    "chapter": "rc",
+    "front": "ما هي ثابتة الزمن لثنائي القطب RC ؟",
+    "back": "τ = R·C ; نظام دائم بعد 5τ"
+  },
+  {
+    "id": "phys-02",
+    "subject": "physics",
+    "chapter": "rc",
+    "front": "تعبير التوتر بين مربطي المكثف عند الشحن u_C(t) ؟",
+    "back": "u_C(t) = E·(1 - e^(-t/τ))"
+  },
+  {
+    "id": "phys-03",
+    "subject": "physics",
+    "chapter": "rc",
+    "front": "تعبير شدة التيار في ثنائي القطب RC عند الشحن i(t) ؟",
+    "back": "i(t) = (E/R)·e^(-t/τ) ; q = C·u_C"
+  },
+  {
+    "id": "phys-04",
+    "subject": "physics",
+    "chapter": "rc",
+    "front": "الطاقة المخزنة في المكثف ؟",
+    "back": "E_e = ½·C·u_C²"
+  },
+  {
+    "id": "phys-05",
+    "subject": "physics",
+    "chapter": "rl",
+    "front": "ثابتة الزمن في ثنائي القطب RL وتعبير i(t) ؟",
+    "back": "τ = L/R ; i(t) = (E/R)·(1 - e^(-t/τ)) ; u_L(t) = E·e^(-t/τ)"
+  },
+  {
+    "id": "phys-06",
+    "subject": "physics",
+    "chapter": "rl",
+    "front": "الطاقة المغنطيسية المخزنة في الوشيعة ؟",
+    "back": "E_m = ½·L·i²"
+  },
+  {
+    "id": "phys-07",
+    "subject": "physics",
+    "chapter": "rlc",
+    "front": "التردد الخاص ω₀ و f₀ لدارة RLC متوالية ؟",
+    "back": "ω₀ = 1/√(L·C) ; f₀ = ω₀/(2π) = 1/(2π√(L·C))"
+  },
+  {
+    "id": "phys-08",
+    "subject": "physics",
+    "chapter": "rlc",
+    "front": "معامل الجودة Q وعرض النطاق Δf لدارة RLC ؟",
+    "back": "Q = L·ω₀/R = (1/R)·√(L/C) ; Δf = R/(2π·L)"
+  },
+  {
+    "id": "phys-09",
+    "subject": "physics",
+    "chapter": "rlc",
+    "front": "المعاوقة Z وفرق الطور φ في دارة RLC متوالية ؟",
+    "back": "Z = √(R² + (Lω - 1/(Cω))²) ; tan φ = (Lω - 1/(Cω))/R"
+  },
+  {
+    "id": "phys-10",
+    "subject": "physics",
+    "chapter": "waves",
+    "front": "علاقة طول الموجة λ بالسرعة v والتردد f ؟",
+    "back": "λ = v·T = v/f"
+  },
+  {
+    "id": "phys-11",
+    "subject": "physics",
+    "chapter": "waves",
+    "front": "كيف نحسب تأخر طوري τ وفرق الطور Δφ بين نقطتين تفصلهما المسافة d ؟",
+    "back": "τ = d/v ; Δφ = 2π·d/λ ; النقطتان على نفس الطور إذا d = k·λ"
+  },
+  {
+    "id": "phys-12",
+    "subject": "physics",
+    "chapter": "nuclear",
+    "front": "قانون التناقص الإشعاعي وعلاقة λ بـ T½ ؟",
+    "back": "N(t) = N₀·e^(-λt) ; λ = ln2 / T½"
+  },
+  {
+    "id": "phys-13",
+    "subject": "physics",
+    "chapter": "nuclear",
+    "front": "تعبير نشاط عينة مشعة A(t) ؟",
+    "back": "A(t) = λ·N(t) = A₀·e^(-λt) (بالـ Bq)"
+  },
+  {
+    "id": "phys-14",
+    "subject": "physics",
+    "chapter": "nuclear",
+    "front": "علاقة الطاقة بطاقة الكتلة Δm ؟",
+    "back": "E = Δm·c² ; 1 u = 931.494 MeV/c² ≈ 931.5 MeV"
+  },
+  {
+    "id": "phys-15",
+    "subject": "physics",
+    "chapter": "nuclear",
+    "front": "طاقة الفوتون E ؟",
+    "back": "E = h·ν = h·c/λ ; h = 6.63×10⁻³⁴ J·s ; c = 3×10⁸ m/s"
+  },
+  {
+    "id": "phys-16",
+    "subject": "physics",
+    "chapter": "projectile",
+    "front": "معادلتا حركة القذيفة في معلم متعامد (بإهمال الاحتكاكات) ؟",
+    "back": "x(t) = v₀·cos α · t ; y(t) = y₀ + v₀·sin α · t - ½·g·t²"
+  },
+  {
+    "id": "phys-17",
+    "subject": "physics",
+    "chapter": "projectile",
+    "front": "مدة الطيران T عند y₀ = 0 ؟",
+    "back": "T = 2·v₀·sin α / g"
+  },
+  {
+    "id": "phys-18",
+    "subject": "physics",
+    "chapter": "projectile",
+    "front": "أقصى ارتفاع H ومدى القذيفة R عند y₀ = 0 ؟",
+    "back": "H = v₀²·sin²α / (2g) ; R = v₀²·sin(2α) / g"
+  },
+  {
+    "id": "phys-19",
+    "subject": "physics",
+    "chapter": "newton",
+    "front": "القانون الثاني لنيوتن ؟",
+    "back": "ΣF⃗ = m·a⃗ (في معلم غاليلي)"
+  },
+  {
+    "id": "phys-20",
+    "subject": "physics",
+    "chapter": "pendulum",
+    "front": "دور النواس البسيط ؟",
+    "back": "T = 2π·√(l/g) — مستقل عن الكتلة وسعة الاهتزاز الصغيرة"
+  }
+]

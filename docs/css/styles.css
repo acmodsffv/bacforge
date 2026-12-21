@@ -221,9 +221,151 @@ input, select, textarea {
 
 .footer { margin-top: 24px; text-align: center; color: var(--muted); font-size: 0.82rem; }
 
+/* ---------- Shared helpers ---------- */
+.ltr, [dir="ltr"] { direction: ltr; unicode-bidi: isolate; }
+.center { text-align: center; }
+.card h3 { margin-top: 4px; }
+.card h4 { margin: 16px 0 8px; font-size: 0.95rem; color: var(--muted); }
+.badge {
+  display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 0.75rem;
+  background: var(--surface-2); border: 1px solid var(--border); color: var(--muted); font-weight: 600;
+}
+.weight-badge { color: var(--accent); border-color: var(--accent); }
+
+/* ---------- Plots & tables ---------- */
+.plot-box { margin-top: 12px; background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px; padding: 6px; overflow: hidden; }
+.plot-box:empty { display: none; }
+.plot-svg { display: block; width: 100%; height: auto; max-height: 420px; }
+.details-box { margin-top: 12px; background: var(--surface-2); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; }
+.details-box summary { cursor: pointer; font-weight: 600; color: var(--muted); }
+.data-table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 0.88rem; }
+.data-table th, .data-table td { border: 1px solid var(--border); padding: 6px 8px; text-align: center; }
+.data-table th { background: var(--surface-2); color: var(--muted); font-weight: 600; }
+.advance-table .row-reactant td:first-child { color: var(--accent); font-weight: 700; }
+.advance-table .row-product td:first-child { color: var(--accent-2); font-weight: 700; }
+
+/* ---------- Buttons / inputs polish ---------- */
+.btn { transition: transform 0.15s ease, background 0.2s ease, border-color 0.2s ease, opacity 0.2s ease; }
+.btn:hover { border-color: var(--accent); }
+.btn:active { transform: translateY(1px); }
+.btn:disabled { opacity: 0.55; cursor: not-allowed; }
+.btn + .btn { margin-inline-start: 6px; }
+.file-btn { display: inline-block; }
+input:focus, select:focus, textarea:focus, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.footer { margin-top: 24px; }
+
+/* ---------- Cards (SM-2) ---------- */
+.cards-toolbar, .quiz-toolbar { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); align-items: end; margin-top: 12px; }
+.kpi-card.small { margin: 0; padding: 8px 12px; }
+.cards-grade { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.cards-grade .btn + .btn { margin-inline-start: 0; }
+.flashcard {
+  background: var(--surface-2); border: 1px solid var(--border); border-radius: 14px; padding: 18px;
+  min-height: 190px; display: flex; flex-direction: column; gap: 12px; justify-content: center; cursor: pointer;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+.flashcard:hover { border-color: var(--accent); }
+.flashcard.flipped { border-color: var(--accent-2); transform: scale(1.01); }
+.flashcard-meta { font-size: 0.78rem; color: var(--muted); }
+.flashcard-label { font-size: 0.75rem; color: var(--muted); font-weight: 700; margin-bottom: 4px; }
+.flashcard-text { font-size: 1.05rem; line-height: 1.7; }
+.flashcard-back { background: var(--surface); border: 1px dashed var(--accent-2); border-radius: 10px; padding: 12px; }
+.flashcard-back .flashcard-text { color: var(--accent-2); font-family: ui-monospace, "Cascadia Code", monospace; }
+.flashcard-hint { font-size: 0.82rem; text-align: center; }
+
+/* ---------- Quiz ---------- */
+.quiz-check { display: flex; align-items: center; padding-bottom: 6px; }
+.quiz-check label { display: flex; gap: 8px; align-items: center; margin: 0; cursor: pointer; }
+.quiz-check input { width: auto; }
+.quiz-progress { display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--muted); margin-bottom: 8px; }
+.quiz-timer { color: var(--warn); font-weight: 700; font-family: ui-monospace, monospace; }
+.quiz-question { margin: 0 0 12px; line-height: 1.8; }
+.quiz-choices { display: grid; gap: 8px; }
+.quiz-choice {
+  text-align: start; padding: 11px 14px; border-radius: 10px; border: 1px solid var(--border);
+  background: var(--surface-2); color: var(--text); cursor: pointer; font-size: 0.95rem; transition: border-color 0.2s ease;
+}
+.quiz-choice:hover:not(:disabled) { border-color: var(--accent); }
+.quiz-choice.correct { border-color: var(--accent-2); background: rgba(34, 197, 94, 0.18); font-weight: 700; }
+.quiz-choice.wrong { border-color: var(--danger); background: rgba(239, 68, 68, 0.18); }
+.quiz-feedback { display: none; margin-top: 12px; background: var(--surface-2); border: 1px solid var(--border); border-radius: 10px; padding: 12px; }
+.quiz-feedback-head { margin: 0 0 6px; font-weight: 700; }
+.quiz-explanation { margin: 0; color: var(--muted); line-height: 1.8; }
+
+/* ---------- Pomodoro ---------- */
+.pomodoro-grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
+.pomodoro-display { text-align: center; margin: 16px 0; }
+.pomodoro-mode { color: var(--muted); font-size: 0.9rem; letter-spacing: 0.5px; }
+.pomodoro-time { font-size: 3.2rem; font-weight: 800; color: var(--accent); font-family: ui-monospace, monospace; line-height: 1.2; }
+.pomodoro-actions { display: flex; gap: 8px; justify-content: center; margin-top: 8px; }
+.pomodoro-actions .btn + .btn { margin-inline-start: 0; }
+
+/* ---------- Planner ---------- */
+.subject-group { background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px; margin-top: 10px; }
+.subject-group summary { cursor: pointer; font-weight: 700; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.mastery-row { display: grid; gap: 4px; padding: 8px 0; border-bottom: 1px dashed var(--border); }
+.mastery-row:last-child { border-bottom: none; }
+.mastery-title { font-size: 0.9rem; }
+.mastery-control { display: flex; align-items: center; gap: 10px; }
+.mastery-slider { flex: 1; accent-color: var(--accent); padding: 0; height: 22px; }
+.mastery-value { min-width: 44px; text-align: end; font-family: ui-monospace, monospace; color: var(--accent); font-weight: 700; }
+.plan-grid { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+.plan-day { background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px; }
+.plan-day h4 { margin: 0 0 6px; color: var(--accent); font-size: 0.95rem; }
+.plan-day ul { margin: 0; padding-inline-start: 18px; font-size: 0.88rem; }
+.plan-day li { margin-bottom: 4px; }
+
+/* ---------- Exams ---------- */
+.exam-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+.tag-check {
+  display: inline-flex; gap: 6px; align-items: center; margin: 0; padding: 6px 10px;
+  border: 1px solid var(--border); border-radius: 999px; background: var(--surface-2); cursor: pointer; color: var(--text);
+}
+.tag-check input { width: auto; }
+
+/* ---------- Cheatsheet (print only) ---------- */
+#cheatsheet-print { display: none; }
+
+/* ---------- Phone ergonomics ---------- */
+@media (max-width: 480px) {
+  .container { padding: 10px 10px 36px; }
+  .topbar { padding: 12px 14px; }
+  .brand h1 { font-size: 1.2rem; }
+  .tabs { gap: 6px; }
+  .tab { padding: 8px 10px; font-size: 0.8rem; }
+  .card { padding: 14px; }
+  .grid-2 { grid-template-columns: 1fr; }
+  .countdown-container { gap: 8px; }
+  .countdown-item { min-width: 58px; padding: 8px; }
+  .countdown-number { font-size: 1.45rem; }
+  .pomodoro-time { font-size: 2.6rem; }
+  .btn { padding: 8px 11px; font-size: 0.85rem; }
+  .plot-box { padding: 4px; }
+  .data-table { font-size: 0.78rem; }
+  .data-table th, .data-table td { padding: 4px 5px; }
+  input, select, textarea { font-size: 16px; }
+}
+
+/* ---------- Print: A4 landscape B&W cheatsheet ---------- */
+@page { size: A4 landscape; margin: 10mm; }
 @media print {
   body { background: #fff !important; color: #000 !important; }
-  .topbar-actions, .tabs, .no-print { display: none !important; }
-  .card { border: 1px solid #000 !important; background: #fff !important; color: #000 !important; }
-  .panel { display: block !important; page-break-inside: avoid; }
+  .topbar-actions, .tabs, .no-print, .footer { display: none !important; }
+  .card { border: 1px solid #000 !important; background: #fff !important; color: #000 !important; box-shadow: none !important; }
+  .panel { display: block !important; page-break-inside: auto; }
+  body.printing-cheatsheet .topbar { display: none !important; }
+  body.printing-cheatsheet .panel { display: none !important; }
+  body.printing-cheatsheet #panel-study { display: block !important; }
+  body.printing-cheatsheet #panel-study > .card:not(#study-export) { display: none !important; }
+  body.printing-cheatsheet #study-export { border: none !important; padding: 0 !important; margin: 0 !important; }
+  body.printing-cheatsheet #study-export > *:not(#cheatsheet-print) { display: none !important; }
+  body.printing-cheatsheet #cheatsheet-print {
+    display: block !important; column-count: 2; column-gap: 8mm;
+    color: #000 !important; background: #fff !important; font-size: 9pt; line-height: 1.35;
+  }
+  .cheat-section { break-inside: avoid; margin-bottom: 4mm; }
+  .cheat-section h3 { font-size: 11pt; margin: 0 0 1.5mm; border-bottom: 1.2pt solid #000; padding-bottom: 1mm; }
+  .cheat-item { break-inside: avoid; margin-bottom: 2mm; }
+  .cheat-q { font-weight: 700; }
+  .cheat-a { font-family: ui-monospace, "Cascadia Code", monospace; }
 }

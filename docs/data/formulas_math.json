@@ -1,0 +1,142 @@
+[
+  {
+    "id": "math-01",
+    "subject": "math",
+    "chapter": "limits",
+    "front": "ما هي النهاية lim (1 - cos x) / x² عندما x → 0 ؟",
+    "back": "lim (1 - cos x)/x² = 1/2 (x → 0)"
+  },
+  {
+    "id": "math-02",
+    "subject": "math",
+    "chapter": "limits",
+    "front": "ما هي النهاية lim sin(x)/x عندما x → 0 ؟",
+    "back": "lim sin(x)/x = 1 (x → 0)"
+  },
+  {
+    "id": "math-03",
+    "subject": "math",
+    "chapter": "exponential_logarithmic",
+    "front": "ما هي النهاية lim (1 + x)^(1/x) عندما x → 0 ؟",
+    "back": "lim (1 + x)^(1/x) = e (x → 0)"
+  },
+  {
+    "id": "math-04",
+    "subject": "math",
+    "chapter": "derivatives",
+    "front": "مشتقة الدالة x^n (n عدد صحيح) ؟",
+    "back": "(x^n)' = n·x^(n-1)"
+  },
+  {
+    "id": "math-05",
+    "subject": "math",
+    "chapter": "derivatives",
+    "front": "مشتقة جداء دالتين (uv)' ؟",
+    "back": "(u·v)' = u'·v + u·v'"
+  },
+  {
+    "id": "math-06",
+    "subject": "math",
+    "chapter": "derivatives",
+    "front": "مشتقة خارج دالتين (u/v)' ؟",
+    "back": "(u/v)' = (u'·v - u·v') / v²"
+  },
+  {
+    "id": "math-07",
+    "subject": "math",
+    "chapter": "exponential_logarithmic",
+    "front": "مشتقة ln(u) ؟",
+    "back": "(ln u)' = u'/u"
+  },
+  {
+    "id": "math-08",
+    "subject": "math",
+    "chapter": "exponential_logarithmic",
+    "front": "مشتقة e^u ؟",
+    "back": "(e^u)' = u'·e^u"
+  },
+  {
+    "id": "math-09",
+    "subject": "math",
+    "chapter": "derivatives",
+    "front": "مشتقة √u ؟",
+    "back": "(√u)' = u' / (2√u)"
+  },
+  {
+    "id": "math-10",
+    "subject": "math",
+    "chapter": "integrals",
+    "front": "دالة أصلية للدالة u'/u ؟",
+    "back": "∫ u'/u dx = ln|u| + c"
+  },
+  {
+    "id": "math-11",
+    "subject": "math",
+    "chapter": "integrals",
+    "front": "دالة أصلية للدالة u'·e^u ؟",
+    "back": "∫ u'·e^u dx = e^u + c"
+  },
+  {
+    "id": "math-12",
+    "subject": "math",
+    "chapter": "integrals",
+    "front": "صيغة المكاملة بالأجزاء ∫ u'·v ؟",
+    "back": "∫ u'·v dx = u·v - ∫ u·v' dx"
+  },
+  {
+    "id": "math-13",
+    "subject": "math",
+    "chapter": "integrals",
+    "front": "كيف نحسب التكامل المحدد ∫ من a إلى b للدالة f ؟",
+    "back": "∫[a→b] f(x) dx = F(b) - F(a) حيث F دالة أصلية لـ f"
+  },
+  {
+    "id": "math-14",
+    "subject": "math",
+    "chapter": "exponential_logarithmic",
+    "front": "ما هي ln(a·b) و ln(a/b) ؟",
+    "back": "ln(a·b) = ln a + ln b ; ln(a/b) = ln a - ln b"
+  },
+  {
+    "id": "math-15",
+    "subject": "math",
+    "chapter": "exponential_logarithmic",
+    "front": "ما هي e^(a+b) ؟",
+    "back": "e^(a+b) = e^a · e^b"
+  },
+  {
+    "id": "math-16",
+    "subject": "math",
+    "chapter": "complex_numbers",
+    "front": "ما هما معيار وعمدة العدد العقدي z = a + bi ؟",
+    "back": "|z| = √(a² + b²) ; arg(z) = θ حيث cos θ = a/|z| و sin θ = b/|z|"
+  },
+  {
+    "id": "math-17",
+    "subject": "math",
+    "chapter": "complex_numbers",
+    "front": "صيغة موافر (Moivre) للعدد العقدي z = r(cos θ + i sin θ) ؟",
+    "back": "z^n = r^n (cos(nθ) + i sin(nθ))"
+  },
+  {
+    "id": "math-18",
+    "subject": "math",
+    "chapter": "sequences",
+    "front": "مجموع حدود متتالية حسابية S_n = u₀ + u₁ + ... + u_n ؟",
+    "back": "S_n = (n + 1)·(u₀ + u_n)/2 = (n + 1)·(2u₀ + n·d)/2"
+  },
+  {
+    "id": "math-19",
+    "subject": "math",
+    "chapter": "sequences",
+    "front": "مجموع حدود متتالية هندسية S_n = u₀ + ... + u_n (q ≠ 1) ؟",
+    "back": "S_n = u₀·(1 - q^(n+1)) / (1 - q)"
+  },
+  {
+    "id": "math-20",
+    "subject": "math",
+    "chapter": "first_order_ode",
+    "front": "ما هو الحل العام للمعادلة التفاضلية y' = a·y + b ؟",
+    "back": "y(x) = C·e^(a·x) - b/a حيث C ثابت يحدده الشرط البدئي"
+  }
+]

@@ -1,0 +1,194 @@
+[
+  {
+    "id": "q-math-01",
+    "subject": "math",
+    "question": "ما هي قيمة lim (x→0) sin(x)/x ؟",
+    "choices": ["0", "1", "1/2", "غير موجودة"],
+    "correct_index": 1,
+    "explanation": "نهاية مرجعية: sin(x)/x → 1 عندما x → 0. نستعملها في اشتقاق الدوال المثلثية."
+  },
+  {
+    "id": "q-math-02",
+    "subject": "math",
+    "question": "مشتقة الدالة f(x) = ln(2x + 1) هي:",
+    "choices": ["1/(2x + 1)", "2/(2x + 1)", "2·ln(2x + 1)", "1/(2x)"],
+    "correct_index": 1,
+    "explanation": "من الشكل (ln u)' = u'/u مع u = 2x + 1، إذن u' = 2، والنتيجة 2/(2x + 1)."
+  },
+  {
+    "id": "q-math-03",
+    "subject": "math",
+    "question": "حلول المعادلة z² + 2z + 5 = 0 في ℂ هي:",
+    "choices": ["1 ± 2i", "-1 ± 2i", "-1 ± 4i", "2 ± i"],
+    "correct_index": 1,
+    "explanation": "Δ = 4 - 20 = -16، إذن z = (-2 ± 4i)/2 = -1 ± 2i."
+  },
+  {
+    "id": "q-math-04",
+    "subject": "math",
+    "question": "قيمة التكامل ∫ من 0 إلى 1 للدالة x² dx هي:",
+    "choices": ["1", "1/2", "1/3", "1/4"],
+    "correct_index": 2,
+    "explanation": "دالة أصلية لـ x² هي x³/3. إذن [x³/3] من 0 إلى 1 = 1/3 - 0 = 1/3."
+  },
+  {
+    "id": "q-math-05",
+    "subject": "math",
+    "question": "في متتالية حسابية u₀ = 3 و d = 4، ما هي قيمة u₅ ؟",
+    "choices": ["19", "20", "23", "17"],
+    "correct_index": 2,
+    "explanation": "uₙ = u₀ + n·d، إذن u₅ = 3 + 5×4 = 3 + 20 = 23."
+  },
+  {
+    "id": "q-math-06",
+    "subject": "math",
+    "question": "الحل العام للمعادلة التفاضلية y' = 2y هو:",
+    "choices": ["y = C·e^(2x)", "y = 2·e^(Cx)", "y = C·x²", "y = C + e^(2x)"],
+    "correct_index": 0,
+    "explanation": "المعادلة من الشكل y' = a·y مع a = 2، وحلها العام y(x) = C·e^(2x)."
+  },
+  {
+    "id": "q-math-07",
+    "subject": "math",
+    "question": "معيار العدد العقدي z = 3 + 4i هو:",
+    "choices": ["7", "5", "25", "√7"],
+    "correct_index": 1,
+    "explanation": "|z| = √(3² + 4²) = √(9 + 16) = √25 = 5."
+  },
+  {
+    "id": "q-math-08",
+    "subject": "math",
+    "question": "lim (x→+∞) (e^x)/x يساوي:",
+    "choices": ["0", "1", "+∞", "e"],
+    "correct_index": 2,
+    "explanation": "النمو الأسي أسرع من أي نمو خطي: e^x/x → +∞ عندما x → +∞."
+  },
+  {
+    "id": "q-phys-01",
+    "subject": "physics",
+    "question": "ثابتة الزمن لثنائي القطب RC حيث R = 1 kΩ و C = 1 µF هي:",
+    "choices": ["1 ms", "10 ms", "0.1 ms", "1 s"],
+    "correct_index": 0,
+    "explanation": "τ = R·C = 1000 Ω × 10⁻⁶ F = 10⁻³ s = 1 ms."
+  },
+  {
+    "id": "q-phys-02",
+    "subject": "physics",
+    "question": "الطاقة المخزنة في مكثف سعته C = 2 µF مشحون بتوتر u = 10 V هي:",
+    "choices": ["10⁻⁴ J", "2×10⁻⁴ J", "10⁻⁵ J", "2×10⁻² J"],
+    "correct_index": 0,
+    "explanation": "E = ½·C·u² = ½ × 2×10⁻⁶ × 10² = 10⁻⁴ J."
+  },
+  {
+    "id": "q-phys-03",
+    "subject": "physics",
+    "question": "في دارة RLC متوالية عند الرنين، المعاوقة Z تساوي:",
+    "choices": ["0", "R", "L·ω₀", "1/(C·ω₀)"],
+    "correct_index": 1,
+    "explanation": "عند الرنين Lω₀ = 1/(Cω₀)، إذن Z = √(R² + 0) = R. التيار يكون أقصى ما يمكن."
+  },
+  {
+    "id": "q-phys-04",
+    "subject": "physics",
+    "question": "موجة ميكانيكية ترددها f = 50 Hz وسرعتها v = 340 m/s. طولها الموجي هو:",
+    "choices": ["6.8 m", "0.147 m", "340 m", "17 m"],
+    "correct_index": 0,
+    "explanation": "λ = v/f = 340/50 = 6.8 m."
+  },
+  {
+    "id": "q-phys-05",
+    "subject": "physics",
+    "question": "نصف العمر T½ لنويدة مشعة هو 5 أيام. بعد 15 يوماً تبقى من العينة:",
+    "choices": ["نصفها", "ربعها", "ثُمنها (1/8)", "لا شيء"],
+    "correct_index": 2,
+    "explanation": "15 يوماً = 3 نصف أعمار. النسبة المتبقية = (1/2)³ = 1/8."
+  },
+  {
+    "id": "q-phys-06",
+    "subject": "physics",
+    "question": "الطاقة الناتجة عن تحول كتلي Δm = 0.002 u تساوي تقريباً:",
+    "choices": ["1.86 MeV", "0.002 MeV", "18.6 MeV", "931.5 MeV"],
+    "correct_index": 0,
+    "explanation": "E = Δm × 931.494 MeV/u = 0.002 × 931.494 ≈ 1.86 MeV."
+  },
+  {
+    "id": "q-phys-07",
+    "subject": "physics",
+    "question": "قذيفة أطلقت بسرعة v₀ = 20 m/s وزاوية α = 30° فوق الأفق (g = 10 m/s²). أقصى ارتفاع تبلغه هو:",
+    "choices": ["5 m", "10 m", "2.5 m", "20 m"],
+    "correct_index": 0,
+    "explanation": "v_y = v₀·sin 30° = 10 m/s. H = v_y²/(2g) = 100/20 = 5 m."
+  },
+  {
+    "id": "q-phys-08",
+    "subject": "physics",
+    "question": "في ثنائي القطب RL، عند إقامة التيار (t → ∞) يصبح التوتر بين مربطي الوشيعة u_L:",
+    "choices": ["E", "E/2", "0", "-E"],
+    "correct_index": 2,
+    "explanation": "u_L(t) = E·e^(-t/τ). عندما t → ∞ يكون e^(-t/τ) → 0، إذن u_L → 0 والتيار i → E/R."
+  },
+  {
+    "id": "q-chem-01",
+    "subject": "chem",
+    "question": "الكتلة المولية لحمض الكبريتيك H₂SO₄ هي تقريباً:",
+    "choices": ["98 g/mol", "88 g/mol", "100 g/mol", "50 g/mol"],
+    "correct_index": 0,
+    "explanation": "M = 2×1 + 32 + 4×16 = 2 + 32 + 64 = 98 g/mol."
+  },
+  {
+    "id": "q-chem-02",
+    "subject": "chem",
+    "question": "كتلة NaOH (M = 40 g/mol) اللازمة لتحضير 500 mL من محلول تركيزه 0.1 mol/L هي:",
+    "choices": ["2 g", "4 g", "0.2 g", "20 g"],
+    "correct_index": 0,
+    "explanation": "n = C·V = 0.1 × 0.5 = 0.05 mol، إذن m = n·M = 0.05 × 40 = 2 g."
+  },
+  {
+    "id": "q-chem-03",
+    "subject": "chem",
+    "question": "قيمة pH محلول حمض قوي تركيزه C = 10⁻³ mol/L هي:",
+    "choices": ["3", "11", "10⁻³", "14"],
+    "correct_index": 0,
+    "explanation": "لحمض قوي [H₃O⁺] = C، إذن pH = -log(10⁻³) = 3."
+  },
+  {
+    "id": "q-chem-04",
+    "subject": "chem",
+    "question": "في المعايرة، لتكافؤ Vₐ = 20 mL من حمض تركيزه Cₐ = 0.1 mol/L مع قاعدة C_b = 0.2 mol/L، حجم القاعدة V_b هو:",
+    "choices": ["40 mL", "5 mL", "10 mL", "20 mL"],
+    "correct_index": 2,
+    "explanation": "Cₐ·Vₐ = C_b·V_b، إذن V_b = (0.1×20)/0.2 = 10 mL."
+  },
+  {
+    "id": "q-chem-05",
+    "subject": "chem",
+    "question": "الكمية الكهربائية Q الناتجة عن تيار شدة I = 2 A خلال مدة t = 10 دقائق هي:",
+    "choices": ["20 C", "1200 C", "600 C", "200 C"],
+    "correct_index": 1,
+    "explanation": "t = 10 دقائق = 600 s. Q = I·t = 2 × 600 = 1200 C."
+  },
+  {
+    "id": "q-chem-06",
+    "subject": "chem",
+    "question": "كتلة النحاس (M = 63.5 g/mol، z = 2) المترسبة في التحليل الكهربائي بمرور Q = 2×96500 C هي:",
+    "choices": ["63.5 g", "31.75 g", "127 g", "6.35 g"],
+    "correct_index": 1,
+    "explanation": "n(Cu) = Q/(z·F) = 2F/(2F) = 1 mol من الإلكترونات → n(Cu) = 0.5 mol، إذن m = 0.5 × 63.5 = 31.75 g."
+  },
+  {
+    "id": "q-chem-07",
+    "subject": "chem",
+    "question": "عند تمديد 10 mL من محلول تركيزه 0.2 mol/L إلى 100 mL، يصبح التركيز الجديد:",
+    "choices": ["0.2 mol/L", "0.02 mol/L", "0.01 mol/L", "2 mol/L"],
+    "correct_index": 1,
+    "explanation": "C₁·V₁ = C₂·V₂، إذن C₂ = (0.2 × 10)/100 = 0.02 mol/L."
+  },
+  {
+    "id": "q-chem-08",
+    "subject": "chem",
+    "question": "في التفاعل N₂ + 3H₂ → 2NH₃، المزيج الابتدائي يحتوي 1 mol من N₂ و 6 mol من H₂. المتفاعل المحدود هو:",
+    "choices": ["H₂", "N₂", "NH₃", "لا يوجد متفاعل محدود"],
+    "correct_index": 1,
+    "explanation": "لـ N₂: 1/1 = 1؛ لـ H₂: 6/3 = 2. أصغر قيمة هي 1، إذن المتفاعل المحدود هو N₂."
+  }
+]

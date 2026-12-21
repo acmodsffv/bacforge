@@ -236,6 +236,9 @@ class MathEval {
 // Export for use in other modules
 if (typeof module !== 'undefined' && module.exports) {
   module.exports = MathEval;
+}
+if (typeof globalThis !== 'undefined') {
+  globalThis.MathEval = MathEval;
 } else if (typeof window !== 'undefined') {
   window.MathEval = MathEval;
 }
